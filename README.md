@@ -9,7 +9,7 @@ El sistema permite la gestión de pedidos, carta, y usuarios, cumpliendo con los
 ## Autor
 
 **Samuel Fraca**
-- Email: samuelfraca2005@gmail.com
+- Email: contacto@sfraca.dev
 - GitHub: [SFraca](https://github.com/SFraca)
 
 ## Instalación
